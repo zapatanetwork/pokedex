@@ -1,0 +1,32 @@
+.header {
+  display: grid;
+  font-size: 1.2rem;
+  font-weight: bold;
+  padding: 10px;
+  place-items: center;
+  background: var(--bg-gradient);
+}
+
+.input {
+  background-color: rgba(255, 255, 255, 0.756);
+  padding: 10px 10px;
+  border-radius: 5px;
+  margin: 10px 10px;
+  border: none;
+  width: 80vh;
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: 0.7px;
+}
+
+.input::placeholder {
+  color: black;
+  font-family: Arial, Helvetica, sans-serif;
+  letter-spacing: 0.7px;
+}
+
+.input:hover {
+  transition: all 0.2s ease;
+  border-color: #ff4500;
+  box-shadow: 0 0 10px #ff4500;
+}
